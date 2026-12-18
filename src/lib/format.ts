@@ -58,19 +58,13 @@ export const QUALITY_CHECKLIST = [
   { key: 'frescura', label: 'Frescura apta para el uso declarado' },
 ];
 
-// Comisión escalonada por volumen
+// Comisión fija del 6 %
 export function tieredFeeCents(subtotalCents: number): number {
-  if (subtotalCents <= 10000) return Math.round(subtotalCents * 0.08);
-  if (subtotalCents <= 50000) return Math.round(subtotalCents * 0.06);
-  if (subtotalCents <= 200000) return Math.round(subtotalCents * 0.04);
-  return Math.round(subtotalCents * 0.03);
+  return Math.round(subtotalCents * 0.06);
 }
 
-export function feeTierLabel(subtotalCents: number): string {
-  if (subtotalCents <= 10000) return '8 % (lote pequeño)';
-  if (subtotalCents <= 50000) return '6 % (lote medio)';
-  if (subtotalCents <= 200000) return '4 % (lote grande)';
-  return '3 % (lote mayorista)';
+export function feeTierLabel(_subtotalCents?: number): string {
+  return '6 %';
 }
 
 export const TRACKING_STEPS = [

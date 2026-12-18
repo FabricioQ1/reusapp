@@ -198,7 +198,7 @@ export const DEMO_SCENARIOS = {
     rubro: 'Retazos de cuero por kg',
     org: 'Taller · El Porvenir',
     doc: 'RUC 20481234567',
-    liquidacion: 'Recibirás S/ 112.00 (comisión 4% sobre S/ 120 lote parcial de 20 kg)',
+    liquidacion: 'Recibirás S/ 112.80 (comisión 6% sobre S/ 120 lote parcial de 20 kg)',
   },
   comprador: {
     title: 'Agroexportadora "Fundo Virú Sur"',
@@ -210,6 +210,6 @@ export const DEMO_SCENARIOS = {
 };
 
 export function waLink(message: string): string {
-  const phone = '51999999999'; // número de asistencia ReUsApp (demo)
+  const phone = '51946442728'; // número de asistencia ReUsApp
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
