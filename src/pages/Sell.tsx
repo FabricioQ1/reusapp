@@ -162,7 +162,7 @@ export default function Sell({ onNavigate }: Props) {
       <div className="mx-auto max-w-2xl">
         <h1 className="font-sora text-3xl font-bold text-ink dark:text-brand-50">Vender un sobrante</h1>
         <p className="mt-2 text-muted dark:text-brand-200">
-          Comisión escalonada por volumen. Tú fijas el precio y recibes el monto menos comisión; el comprador ve el total con flete compartido.
+          Comisión fija de 6%. Tú fijas el precio y recibes el monto menos comisión; el comprador ve el total con flete compartido.
         </p>
 
         <form onSubmit={submit} className="mt-8 space-y-6">

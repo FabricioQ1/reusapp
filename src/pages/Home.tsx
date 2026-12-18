@@ -94,7 +94,7 @@ export default function Home({ onNavigate }: Props) {
   ];
 
   const faqs = [
-    { q: '¿Tengo que pagar para publicar?', a: 'No. Publicar es gratis. La comisión es escalonada según volumen: 8% (lote pequeño), 6%, 4% y 3% (lote mayorista).' },
+    { q: '¿Tengo que pagar para publicar?', a: 'No. Publicar es gratis. La comisión es fija: 6% sobre el subtotal del lote.' },
     { q: '¿Puedo comprar una parte del lote?', a: 'Sí. Cada publicación define un lote mínimo y un lote total; compras la cantidad que quieras dentro de ese rango.' },
     { q: '¿Cómo se ve el precio total?', a: 'En la ficha y en Mi pedido verás: Subtotal del lote + Flete compartido = Total final, sin sorpresas.' },
     { q: '¿Cómo se aseguran los pagos?', a: 'El pago queda en custodia (Pago Asegurado) hasta que el comprador da conformidad. Recién entonces se liberan los fondos al vendedor.' },
@@ -108,7 +108,7 @@ export default function Home({ onNavigate }: Props) {
       <section className="bg-ink text-white dark:bg-brand-900 dark:border-b dark:border-brand-700">
         <div className="section py-16 sm:py-24">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-lime-accent px-3 py-1 text-xs font-bold text-ink">
-            Versión V3 · Verificación, transparencia y seguimiento
+            Verificación, transparencia y seguimiento
           </span>
           <h1 className="mt-4 font-sora text-3xl font-bold leading-tight sm:text-5xl">
             Descubre el valor en tus sobrantes
@@ -227,7 +227,7 @@ export default function Home({ onNavigate }: Props) {
 
       {/* Qué es ReUsApp */}
       <section className="section py-14">
-        <h2 className="font-sora text-2xl font-bold text-ink dark:text-brand-50">Qué es ReUsApp V3</h2>
+        <h2 className="font-sora text-2xl font-bold text-ink dark:text-brand-50">Qué es ReUsApp</h2>
         <p className="mt-2 text-muted dark:text-brand-200">El intermediario de confianza entre sobrantes e insumos.</p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {features.map((f) => (
@@ -335,7 +335,7 @@ export default function Home({ onNavigate }: Props) {
         )}
       </section>
 
-      {/* Precio claro con flete compartido y comisión escalonada */}
+      {/* Precio claro con flete compartido y comisión fija */}
       <section className="section py-14">
         <div className="card">
           <h2 className="font-sora text-2xl font-bold text-ink dark:text-brand-50">Compra con el precio claro</h2>
@@ -446,7 +446,7 @@ export default function Home({ onNavigate }: Props) {
             className="btn-primary shrink-0"
             style={{ background: '#25D366' }}
           >
-            <MessageCircle className="h-4 w-4" /> Abrir WhatsApp
+            <MessageCircle className="h-4 w-4" /> Abrir WhatsApp · +51 946 442 728
           </a>
         </div>
       </section>
