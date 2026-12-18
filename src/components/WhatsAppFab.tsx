@@ -21,6 +21,7 @@ export default function WhatsAppFab() {
           <p className="mt-2 text-xs text-muted dark:text-brand-200">
             Ayuda, publicación asistida, avisos y soporte directo. Te responde el equipo de ReUsApp.
           </p>
+          <p className="mt-1 text-xs font-semibold text-ink dark:text-brand-50">+51 946 442 728</p>
           <div className="mt-3 flex flex-col gap-2">
             <a
               href={waLink(helpMsg)}
