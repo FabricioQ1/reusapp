@@ -41,6 +41,7 @@ export default function Header({ current, onNavigate }: Props) {
             <Recycle className="h-5 w-5" />
           </span>
           <span className="font-sora text-lg font-bold text-ink dark:text-brand-50">ReUsApp</span>
+          <span className="ml-1 hidden rounded-full bg-lime-accent px-2 py-0.5 text-[10px] font-bold text-ink sm:inline">V3</span>
         </button>
 
         <nav className="hidden items-center gap-1 md:flex">

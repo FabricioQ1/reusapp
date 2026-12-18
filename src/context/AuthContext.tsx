@@ -7,7 +7,7 @@ const DEMO_USER_ID = '00000000-0000-0000-0000-000000000000';
 const DEMO_PROFILE: Profile = {
   id: DEMO_USER_ID,
   full_name: 'Usuario Demo',
-  phone: '+51 946 442 728',
+  phone: '+51 999 999 999',
   role: 'user',
   verified: true,
   doc_type: 'RUC',
